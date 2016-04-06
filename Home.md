@@ -5,7 +5,6 @@ Welcome to the RPG-skeleton wiki!
 - MAGICKA, TRANSISTOR  
 - emotion bar with emotion icon for the teen
 - internal fight between the teen & the cat. Can be triggered when emotion bar turns full angry  
-- 
   
 ## Unused ideas#
 - hidden object. you see if the scene is important and take picture, then find info in the picture.  
