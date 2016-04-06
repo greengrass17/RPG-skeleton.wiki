@@ -2,7 +2,7 @@ Welcome to the RPG-skeleton wiki!
 
 ##Ideas#
 - u play as a magical cat companion of a teenager on a quest to ... (kill a monster?, fight sth?, ...). You were sent to do it, and cooperate with him/her is the only way to achieve this common goal. 2 main challenges: deal with a teenager's personality, temper, ... ; help him/her in fights (understand his/her visual cue for abilities & what the enemy is casting, use your ability to strengthen his/hers, shield, block, ...)  
-- MAGICKA  
+- MAGICKA, TRANSISTOR  
 - emotion bar with emotion icon for the teen
 - internal fight between the teen & the cat. Can be triggered when emotion bar turns full angry  
 - 
