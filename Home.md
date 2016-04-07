@@ -9,7 +9,9 @@ Welcome to the RPG-skeleton wiki!
 - item pickup enable skills (single target/aoe dmg, burst/over time dmg, heal/shield, close/long range, flying/swimming)
 - skills from human & cat can be combined
 - death penalty: loose 1 item?
-- training session with score (test combinations, practice timing/positioning). Human change mood with score.  
+- training session with score (test combinations, practice timing/positioning). Human change mood with score.
+- cat has to gain trust from human. However, cat secretly communicate with higher order when human falls asleep.
+- cat has massive wave clear to be use for critical situation. Most effective when human trust cat so waves of enemies can be stacked.  
   
 ## Unused ideas#
 - hidden object. you see if the scene is important and take picture, then find info in the picture.  
