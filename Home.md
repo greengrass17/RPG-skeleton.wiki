@@ -11,7 +11,8 @@ Welcome to the RPG-skeleton wiki!
 - death penalty: loose 1 item?
 - training session with score (test combinations, practice timing/positioning). Human change mood with score.
 - cat has to gain trust from human. However, cat secretly communicate with higher order when human falls asleep.
-- cat has massive wave clear to be use for critical situation. Most effective when human trust cat so waves of enemies can be stacked.  
+- cat has massive wave clear to be use for critical situation. Most effective when human trust cat so waves of enemies can be stacked.
+- a king rules over a small country for several years. a secret prophecy about a kid with power of nature will be the next king. being scared, the king create a competition to find the kid. A small, skinny teen competed to wins a bet/money got the attention. But he doesnt want to meet the king. the king sends a cat to lure him to the castle (saying he wants the kid to be a general for the army). The cat helps the kid develops life goal and ambition (he lacks a father figure?), so after some time, the kid got excited about being a general, taking more responsibilities. However, the cat gradually realizes the shady nature of his task. He tries to protect both the relationship and the kid. But the kid finds out about the secret. A fight.
   
 ## Unused ideas#
 - hidden object. you see if the scene is important and take picture, then find info in the picture.  
